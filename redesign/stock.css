@@ -1,0 +1,42 @@
+/* RONG live stock — page-specific styles on top of redesign/style.css */
+.stock-main{padding:150px 0 110px;background:#141317;min-height:100vh}
+.stock-head{display:flex;justify-content:space-between;align-items:end;gap:28px;flex-wrap:wrap;margin-bottom:44px}
+.stock-head h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(46px,6vw,86px);line-height:.95;letter-spacing:-.05em;margin:22px 0 0}
+.stock-head h1 em{color:#dfa99b;font-size:.9em}
+.stock-head p{max-width:340px;font-size:13.5px;line-height:1.7;color:#b7aeaa;margin:0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:0 0 42px}
+.kpi{border:1px solid #ffffff26;background:#1b181c;padding:16px 18px}
+.kpi span{display:block;font-size:9px;letter-spacing:.18em;font-weight:800;color:#a29a95}
+.kpi b{display:block;font-family:Georgia,serif;font-weight:400;font-size:29px;margin-top:8px;letter-spacing:-.02em}
+.kpi b.low{color:#e6b877}.kpi b.out{color:#f04937}
+.group{margin:0 0 34px}
+.group-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;border-bottom:1px solid #ffffff26;padding-bottom:10px;margin-bottom:6px}
+.group-head h2{font-size:13px;letter-spacing:.2em;font-weight:800;text-transform:uppercase;margin:0}
+.group-head span{font-size:10px;letter-spacing:.12em;color:#9a918c}
+.sizes{display:flex;flex-wrap:wrap;gap:10px;padding:14px 0 0}
+.size{border:1px solid #ffffff2b;background:#1b181c;min-width:126px;padding:13px 14px;position:relative}
+.size-flag{position:absolute;top:0;right:0;font-size:8px;letter-spacing:.14em;font-weight:800;padding:4px 7px}
+.size-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.size-code{font-size:9.5px;letter-spacing:.13em;color:#a29a95;font-weight:800}
+.size-n{font-family:Georgia,serif;font-size:26px;line-height:1}
+.size-n small{font-family:Arial,sans-serif;font-size:9px;letter-spacing:.14em;color:#8d8681;margin-left:4px}
+.size-meta{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:9.5px;letter-spacing:.1em;color:#9a918c}
+.dot{display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.dot.ok{background:#5cb87f}.dot.low{background:#e6b877}.dot.out{background:#f04937}
+.size.ok{border-color:#ffffff2b}
+.size.low{border-color:#e6b87773;background:#241f18}
+.size.out{border-color:#f0493780;background:#251a1a}
+.size.out .size-n{color:#f04937}
+.live-bar{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;font-size:10px;letter-spacing:.12em;color:#9a918c;margin-top:34px;border-top:1px solid #ffffff1f;padding-top:18px}
+.live-bar button{background:none;border:1px solid #ffffff59;color:#f0e8e2;padding:11px 15px;font-size:9px;letter-spacing:.13em;font-weight:800}
+.live-bar button:hover{background:#f04937;border-color:#f04937;color:#fff}
+.live-dot-pulse{display:inline-block;width:7px;height:7px;border-radius:50%;background:#5cb87f;margin-right:7px;vertical-align:1px}
+.note{font-size:11.5px;line-height:1.7;color:#9a918c;max-width:620px;margin-top:20px}
+.fail{border:1px solid #f0493766;background:#251a1a;padding:16px;color:#f3d9d5;font-size:12.5px;line-height:1.6;margin:26px 0}
+@media(max-width:700px){
+  .stock-main{padding:120px 0 80px}
+  .stock-head{display:block}
+  .stock-head p{margin-top:18px;max-width:none}
+  .size{min-width:calc(50% - 5px);flex:1 1 calc(50% - 5px)}
+  .kpi b{font-size:24px}
+}
